@@ -24,7 +24,7 @@ openssl req -x509 -nodes -days 365 -newkey rsa:2048 \
 ```
 ### Start the Server
 - Start the server container in the background (the `-d` flag keeps your terminal free for the next commands)
-- Avoid creating duplicate stunnel containers on port 443
+- Avoid creating duplicate stunnel containers on port 443 by running docker command in multiple directories
 ```
 docker compose up --build -d
 ```
